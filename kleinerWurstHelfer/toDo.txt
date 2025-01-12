@@ -1,0 +1,18 @@
+V0.99
+erl - Kommawerte (0,6) werden richtig gespeichert aber nich richtig eingelesen
+erl - Hülle wird nicht im Rezept gespeichert oder beim Aufruf nicht eingelesen
+erl - kilowerte Gewürze im Rezeptausdruck einfügen
+erl - Rezeptkopie funzt nicht
+erl - Rezeptbemerkung nicht nutzbar
+erl - Rezeptkopie Zubereitung TXT wird nicht mit kopiert. (rezept_pos_zubereitung)
+
+- DB kopie funktioniert nicht
+- Rezepte ex/import
+- pdf Ausdruck skalieren
+
+2024 V1.01.1
+erl -> Rezeptliste alphabetisch sortiert öffnen
+-> Layout Rezeptdetails verschiebbar machen
+-> Umrechnung Rezeptdetails von realen Gewicht zu Prozent
+-> Rezeptreport überarbeiten
+

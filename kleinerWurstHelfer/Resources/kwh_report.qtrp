@@ -1,0 +1,122 @@
+<!DOCTYPE CuteReport>
+<Report>
+ <properties>
+  <name type="QString">kwh_rezept</name>
+  <author type="QString">HH 2024</author>
+  <description type="QString"></description>
+  <script type="QString"></script>
+  <version type="int">0</version>
+  <defaultStorage type="QString"></defaultStorage>
+  <defaultRenderer type="QString"></defaultRenderer>
+  <defaultPrinter type="QString"></defaultPrinter>
+  <variables type="QVariantHash">
+   <key name="tr">
+    <value type=""/>
+   </key>
+  </variables>
+  <customData type="QVariantHash">
+   <key name="moduleVariables">
+    <value type="QStringList">
+     <string type="QString">tr</string>
+    </value>
+   </key>
+   <key name="translator">
+    <value type="QVariantHash">
+     <key name="items">
+      <value type="QVariantHash">
+       <key name="">
+        <value type="QVariantHash">
+         <key name="data">
+          <value type="QVariantHash">
+           <key name="-1">
+            <value type="QVariantHash">
+             <key name="isHTML">
+              <value type="bool">false</value>
+             </key>
+             <key name="tr">
+              <value type="QVariantHash"/>
+             </key>
+            </value>
+           </key>
+          </value>
+         </key>
+         <key name="ids">
+          <value type="QVariantHash"/>
+         </key>
+        </value>
+       </key>
+      </value>
+     </key>
+     <key name="langs">
+      <value type="QStringList">
+       <string type="QString">de</string>
+      </value>
+     </key>
+    </value>
+   </key>
+   <key name="translator_codes">
+    <value type="QStringList">
+     <string type="QString">de</string>
+    </value>
+   </key>
+   <key name="translator_languages">
+    <value type="QStringList">
+     <string type="QString">de - German (Deutsch)</string>
+    </value>
+   </key>
+  </customData>
+  <inheritanceData type="QVariantHash"/>
+ </properties>
+ <children>
+  <Printer moduleVersion="1" extends="" moduleName="Standard::Printer">
+   <properties>
+    <objectName type="QString">Printer</objectName>
+    <printerName type="QString"></printerName>
+    <showDialog type="bool">true</showDialog>
+    <scaleToFit type="bool">true</scaleToFit>
+    <keepAspectRatio type="bool">false</keepAspectRatio>
+    <doubleSided type="bool">false</doubleSided>
+    <useDuplexerIfExists type="bool">false</useDuplexerIfExists>
+   </properties>
+  </Printer>
+  <Storage moduleVersion="1" extends="" moduleName="Standard::FileSystem">
+   <properties>
+    <objectName type="QString">file</objectName>
+    <objectsRootPath type="QString">D:/CLOUD/OCloudHH/GoogleCloud/VS_Projekte/QT/kleinerWurstHelfer-0.99/kleinerWurstHelfer/Resources</objectsRootPath>
+    <rootRelative type="bool">false</rootRelative>
+    <askForOverwrite type="bool">true</askForOverwrite>
+   </properties>
+  </Storage>
+  <Page moduleVersion="1" extends="Standard::Page" moduleName="Extended::Page">
+   <properties>
+    <objectName type="QString">PageExt</objectName>
+    <orientation type="int">0</orientation>
+    <format type="QString">A4</format>
+    <paperSize type="QSizeF">210,297</paperSize>
+    <unit type="QString">Millimeter</unit>
+    <dpi type="int">96</dpi>
+    <columns type="int">1</columns>
+    <columnFillDirection type="int">1</columnFillDirection>
+    <background type="QColor">255,255,255,255</background>
+    <order type="int">0</order>
+    <font type="QFont">MS Shell Dlg 2,5.5,-1,5,50,0,0,0,0,0</font>
+    <marginLeft type="double">10</marginLeft>
+    <marginTop type="double">10</marginTop>
+    <marginRight type="double">10</marginRight>
+    <marginBottom type="double">10</marginBottom>
+    <margins type="CuteReport::Margins">10,10,10,10</margins>
+    <printOnPreviousPage type="bool">false</printOnPreviousPage>
+    <allowMirrorMargins type="bool">true</allowMirrorMargins>
+    <endlessWidth type="bool">false</endlessWidth>
+    <endlessHeight type="bool">false</endlessHeight>
+    <pageFlags type="int">0</pageFlags>
+    <useGrid type="bool">false</useGrid>
+    <gridStep type="double">2</gridStep>
+    <magnetValue type="int">0</magnetValue>
+    <magnetRate type="int">6</magnetRate>
+    <gridSteps type="QString">0=2</gridSteps>
+    <resetPageNumber type="bool">false</resetPageNumber>
+   </properties>
+  </Page>
+ </children>
+</Report>
