@@ -1,3 +1,9 @@
+//
+// kompiliert mit 
+// Release 6.10.0_msvc2022_64
+// Debug 6.10.0_msvc2022_64
+// Modules: core;gui;widgets;printsupport;sql;svg;webchannel;webview;positioning;webenginewidgets;pdf
+
 #ifndef SETTINGS_H
 #define SETTINGS_H
 
@@ -7,6 +13,7 @@
 //#include <qwidget.h>
 //#include <qmainwindow.h>
 #include <qsize.h>
+#include <qpoint.h>
 
 class Settings : public QSettings
 {
@@ -22,6 +29,11 @@ public:
 	QSize getWindowSize();
 	void setWindowPos(const QPoint & pos);
 	QPoint getWindowPos();
+
+	void setDarkMode(const bool& state);
+	bool getDarkMode();
+	void setAnzeigeKosten(const bool& state);
+	bool getAnzeigeKosten();
 
 };
 

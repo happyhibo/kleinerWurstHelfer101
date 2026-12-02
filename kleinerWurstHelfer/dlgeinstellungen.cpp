@@ -33,6 +33,7 @@ dlgEinstellungen::dlgEinstellungen(QWidget *parent)	: QDialog(parent)
 
 
 	leseSettingDB();
+	leseSettingsAnzeigen();
 	
 }
 
@@ -47,8 +48,13 @@ void dlgEinstellungen::Seitenwechsel(QListWidgetItem *current, QListWidgetItem *
 {
 	if (!current)
 		current = previous;
+	int idx = listWidget_Einstellungen->row(current);
+	stackedWidget->setCurrentIndex(idx);
 
-	stackedWidget->setCurrentIndex(listWidget_Einstellungen->row(current));
+	//if (idx == 2)
+	//{
+	//	leseSettingsAnzeigen();
+	//}
 
 }
 
@@ -60,8 +66,8 @@ void dlgEinstellungen::leseSettingDB()
 	//QString dbPfadini = settings->value("DB_Pfad").toString();
 	//settings->endGroup();
 	QString dbPfadini = settings.getDatabasePath();
-
 	lineEdit_DBPath->setText(dbPfadini);
+	CopyDB = false;
 
 }
 
@@ -144,7 +150,67 @@ void dlgEinstellungen::on_pushButton_getPath_clicked()
 
 void dlgEinstellungen::accepted() {
 
+	schreibeSettingsAnzeigen();
 	schreibeSettingDB();
 	accept();
 
+}
+
+
+void dlgEinstellungen::leseSettingsAnzeigen()
+{
+	state_Darkmode = settings.getDarkMode();
+	checkBox_Darkmode->setChecked(state_Darkmode);
+	//checkBox_Darkmode->clicked(state_Darkmode);
+	//if (state_Darkmode)
+	//{
+	//	checkBox_Darkmode->setCheckState(Qt::CheckState::Checked);
+	//}
+	//else
+	//{
+	//	checkBox_Darkmode->setCheckState(Qt::CheckState::Unchecked);
+	//}
+
+	bool state_Kostenblock = settings.getAnzeigeKosten();
+	checkBox_Darkmode->setChecked(state_Kostenblock);
+	
+	
+	
+}
+
+void dlgEinstellungen::schreibeSettingsAnzeigen()
+{
+	bool state_Darkmode = checkBox_Darkmode->isChecked();
+	settings.setDarkMode(state_Darkmode);
+
+	bool state_Kostenblock = checkBox_Kostenblock->isChecked();
+	settings.setAnzeigeKosten(state_Kostenblock);
+}
+
+
+void dlgEinstellungen::on_checkBox_Darkmode_checkStateChanged(Qt::CheckState state)
+{
+	qDebug() << "State: " << checkBox_Darkmode->isChecked();
+	qDebug() << "Checkstate: " << state;
+	if (state == Qt::CheckState::Checked)
+	{
+
+	}
+	else
+	{
+
+	}
+}
+
+
+void dlgEinstellungen::on_checkBox_Kostenblock_checkStateChanged(Qt::CheckState state)
+{
+	if (state == Qt::CheckState::Checked)
+	{
+
+	}
+	else
+	{
+
+	}
 }

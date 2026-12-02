@@ -16,9 +16,9 @@
 #endif
 
 #define DB_VERSION		1
-#define APP_VERSION 	"1.02.0"
+#define APP_VERSION 	"2.00.0"
 #define APP_NAME		"kleinerWurstHelfer"
-#define APP_KURZNAME	"KWH 2024"
+#define APP_KURZNAME	"KWH2"
 
 
 //Fehlermeldungen

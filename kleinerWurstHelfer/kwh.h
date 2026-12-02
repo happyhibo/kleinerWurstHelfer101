@@ -36,6 +36,7 @@
 #include "dlgeinstellungen.h"
 #include "dlgumrechnen.h"
 #include "settings.h"
+#include <qstylehints.h>
 
 class KWH : public QMainWindow, public Ui::KWHClass
 {
@@ -105,8 +106,8 @@ private slots:
 	void changeEintragDarm(int row, int col);
 
 	void oeffneEinstellungen();
-
 	void oeffneUmrechnung();
+	void setFarbschema();
 
 	void slot_itemchanged();
 	void slot_pushButton_Rezept_anlegen_clicked();

@@ -46,6 +46,7 @@ void KWH::leseSettings()
 	this->resize(settings.getWindowSize());
 	this->move(settings.getWindowPos());
 
+	setFarbschema();
 }
 
 void KWH::schreibeSettings()
@@ -509,7 +510,7 @@ void KWH::slot_pushButton_Rezept_kopieren_clicked() {
 		fuelleRezeptauswahl();
 	}
 
-	pushButton_Rezept_loeschen->setEnabled(true);
+	pushButton_Rezept_kopieren->setEnabled(true);
 
 }
 
@@ -2308,6 +2309,7 @@ void KWH::oeffneEinstellungen()
 	if (dlgE.exec() == QDialog::Accepted)
 	{
 		//QMessageBox::information(this, "test", "Test Accepted");
+		setFarbschema();
 	}
 		
 
@@ -2351,4 +2353,20 @@ void KWH::oeffneUmrechnung()
 		}
 	}
 
+}
+
+
+void KWH::setFarbschema()
+{
+	QStyleHints* styleHints = QGuiApplication::styleHints();
+
+
+	if (settings.getDarkMode())
+	{
+		styleHints->setColorScheme(Qt::ColorScheme::Dark);
+	}
+	else
+	{
+		styleHints->setColorScheme(Qt::ColorScheme::Light);
+	}
 }

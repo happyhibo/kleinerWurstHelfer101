@@ -26,15 +26,25 @@ public:
 private:
 	void leseSettingDB();
 	void schreibeSettingDB();
+	void leseSettingsAnzeigen();
+	void schreibeSettingsAnzeigen();
 
 	QString DBPfadAlt;
 	bool CopyDB;
+	bool DarkMode;
+	bool state_Darkmode;
 
 
 private slots:
 	void Seitenwechsel(QListWidgetItem * current, QListWidgetItem * previous);
 	void on_pushButton_getPath_clicked();
 	void accepted();
+
+	
+
+	void on_checkBox_Darkmode_checkStateChanged(Qt::CheckState state);
+	void on_checkBox_Kostenblock_checkStateChanged(Qt::CheckState state);
+
 
 };
 

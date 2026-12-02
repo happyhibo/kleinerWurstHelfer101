@@ -74,3 +74,33 @@ QPoint Settings::getWindowPos()
 	endGroup();
 	return pos;
 }
+
+void Settings::setDarkMode(const bool &state)
+{
+	beginGroup("Farbschema");
+	setValue("DarkMode", state);
+	endGroup();
+}
+
+bool Settings::getDarkMode()
+{
+	beginGroup("Farbschema");
+	bool bDM = value("DarkMode").toBool();
+	endGroup();
+	return bDM;
+}
+
+void Settings::setAnzeigeKosten(const bool& state)
+{
+	beginGroup("AnzeigeKosten");
+	setValue("Kostenblock_ausblenden", state);
+	endGroup();
+}
+
+bool Settings::getAnzeigeKosten()
+{
+	beginGroup("AnzeigeKosten");
+	bool bkosten = value("Kostenblock_ausblenden").toBool();
+	endGroup();
+	return bkosten;
+}

@@ -37,7 +37,7 @@
        </font>
       </property>
       <property name="styleSheet">
-       <string notr="true">background-color: rgb(232, 232, 232);</string>
+       <string notr="true"/>
       </property>
       <property name="currentIndex">
        <number>1</number>
@@ -64,7 +64,7 @@
              </sizepolicy>
             </property>
             <property name="styleSheet">
-             <string notr="true">background-color: rgb(250, 250, 250);</string>
+             <string notr="true"/>
             </property>
             <property name="editTriggers">
              <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
@@ -228,9 +228,6 @@
                   <bold>true</bold>
                  </font>
                 </property>
-                <property name="styleSheet">
-                 <string notr="true">background-color: rgb(255, 255, 255);</string>
-                </property>
                </widget>
               </item>
              </layout>
@@ -309,7 +306,7 @@
                  <enum>Qt::ContextMenuPolicy::DefaultContextMenu</enum>
                 </property>
                 <property name="styleSheet">
-                 <string notr="true">background-color: rgb(255, 255, 255);</string>
+                 <string notr="true"/>
                 </property>
                 <property name="editable">
                  <bool>false</bool>
@@ -383,7 +380,7 @@
                  <enum>Qt::FocusPolicy::ClickFocus</enum>
                 </property>
                 <property name="styleSheet">
-                 <string notr="true">background-color: rgb(255, 255, 255);</string>
+                 <string notr="true"/>
                 </property>
                 <property name="editable">
                  <bool>false</bool>
@@ -445,7 +442,7 @@
                  </font>
                 </property>
                 <property name="styleSheet">
-                 <string notr="true">background-color: rgb(255, 255, 255);</string>
+                 <string notr="true"/>
                 </property>
                 <property name="alignment">
                  <set>Qt::AlignmentFlag::AlignRight|Qt::AlignmentFlag::AlignTrailing|Qt::AlignmentFlag::AlignVCenter</set>
@@ -521,7 +518,7 @@
                  </font>
                 </property>
                 <property name="styleSheet">
-                 <string notr="true">background-color: rgb(255, 255, 255);</string>
+                 <string notr="true"/>
                 </property>
                </widget>
               </item>
@@ -590,7 +587,7 @@
              <item>
               <widget class="QTableWidget" name="tableWidget_Fleisch">
                <property name="styleSheet">
-                <string notr="true">background-color: rgb(255, 255, 255);</string>
+                <string notr="true"/>
                </property>
                <property name="editTriggers">
                 <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
@@ -688,7 +685,7 @@
              <item>
               <widget class="QTableWidget" name="tableWidget_Gewuerze">
                <property name="styleSheet">
-                <string notr="true">background-color: rgb(255, 255, 255);</string>
+                <string notr="true"/>
                </property>
                <property name="editTriggers">
                 <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
@@ -813,19 +810,20 @@
          <widget class="QToolBox" name="toolBox_Zutaten">
           <property name="font">
            <font>
+            <pointsize>10</pointsize>
             <bold>true</bold>
            </font>
           </property>
           <property name="currentIndex">
-           <number>0</number>
+           <number>3</number>
           </property>
           <widget class="QWidget" name="page_Fleisch">
            <property name="geometry">
             <rect>
              <x>0</x>
              <y>0</y>
-             <width>303</width>
-             <height>128</height>
+             <width>434</width>
+             <height>139</height>
             </rect>
            </property>
            <attribute name="label">
@@ -932,8 +930,8 @@
             <rect>
              <x>0</x>
              <y>0</y>
-             <width>303</width>
-             <height>128</height>
+             <width>434</width>
+             <height>139</height>
             </rect>
            </property>
            <attribute name="label">
@@ -1020,8 +1018,8 @@
             <rect>
              <x>0</x>
              <y>0</y>
-             <width>303</width>
-             <height>128</height>
+             <width>434</width>
+             <height>139</height>
             </rect>
            </property>
            <attribute name="label">
@@ -1114,8 +1112,8 @@
             <rect>
              <x>0</x>
              <y>0</y>
-             <width>887</width>
-             <height>156</height>
+             <width>1280</width>
+             <height>172</height>
             </rect>
            </property>
            <attribute name="label">
@@ -1131,6 +1129,7 @@
                   <property name="font">
                    <font>
                     <pointsize>10</pointsize>
+                    <bold>true</bold>
                    </font>
                   </property>
                   <property name="text">
@@ -1200,6 +1199,7 @@
                   <property name="font">
                    <font>
                     <pointsize>10</pointsize>
+                    <bold>true</bold>
                    </font>
                   </property>
                   <property name="text">
@@ -1269,6 +1269,7 @@
                   <property name="font">
                    <font>
                     <pointsize>10</pointsize>
+                    <bold>true</bold>
                    </font>
                   </property>
                   <property name="text">
@@ -1400,7 +1401,7 @@
      <x>0</x>
      <y>0</y>
      <width>1153</width>
-     <height>22</height>
+     <height>26</height>
     </rect>
    </property>
    <widget class="QMenu" name="menuDatei">

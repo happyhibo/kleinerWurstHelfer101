@@ -19,7 +19,7 @@
 #include "errormessage.h"
 #include "definitionen.h"
 #include <qstringlist.h>
-
+#include <qregularexpression.h>
 
 class myNewDialog : public QDialog, public Ui::myNewDialog
 {

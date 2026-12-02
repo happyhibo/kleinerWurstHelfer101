@@ -113,8 +113,8 @@ void myNewDialog::NewInputLine(int index, QString Label) {
 	if (Label == "Preis per Einh. :")
 	{
 		//lineEdit[index]->setInputMethodHints(Qt::ImhFormattedNumbersOnly);
-		QRegExp rx("[0-9\.\,]*");
-		lineEdit[index]->setValidator(new QRegExpValidator(rx, lineEdit[index]));
+		QRegularExpression rx("[0-9\.\,]*");
+		lineEdit[index]->setValidator(new QRegularExpressionValidator(rx, lineEdit[index]));
 	}
 
 

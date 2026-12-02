@@ -15,8 +15,9 @@ dlgUmrechnen::dlgUmrechnen(QWidget *parent) : QDialog(parent)
     setLabelGesamtmasse(0);
     setLabelProzent(0.0);
 
-    tableWidget_Umrechnen_Zutaten->setVerticalHeader(false);
-    tableWidget_Umrechnen_Zutaten->setEditTriggers(false);
+    //tableWidget_Umrechnen_Zutaten->setVerticalHeader(false);
+    tableWidget_Umrechnen_Zutaten->verticalHeader()->setVisible(false);
+    tableWidget_Umrechnen_Zutaten->setEditTriggers(QAbstractItemView::NoEditTriggers);
     tableWidget_Umrechnen_Zutaten->setColumnHidden(0, true); //id
     tableWidget_Umrechnen_Zutaten->setColumnWidth(1, 150);
     tableWidget_Umrechnen_Zutaten->setColumnWidth(2, 100);

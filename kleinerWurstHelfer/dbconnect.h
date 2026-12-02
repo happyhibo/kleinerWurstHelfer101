@@ -79,8 +79,8 @@ static bool UpdateDB_v1_v2()
 	else {
 		ErrorMessage *errorMessage = new ErrorMessage();
 		errorMessage->showMessage(ERR_SQL_DB_ABFRAGE, TYPE_WARNUNG,
-			CANCEL_NO, QObject::trUtf8("Rückgabe:\n") + query.lastError().databaseText()
-			+ QObject::trUtf8("\nSQL-Befehl:\n") + sql);
+			CANCEL_NO, "Rückgabe:\n" + query.lastError().databaseText()
+			+ "\nSQL-Befehl:\n" + sql);
 		return false;
 	}
 
@@ -92,8 +92,8 @@ static bool UpdateDB_v1_v2()
 		if (!query.exec(sql)) {
 			ErrorMessage *errorMessage = new ErrorMessage();
 			errorMessage->showMessage(ERR_SQL_DB_ABFRAGE, TYPE_WARNUNG,
-				CANCEL_NO, QObject::trUtf8("Rückgabe:\n") + query.lastError().databaseText()
-				+ QObject::trUtf8("\nSQL-Befehl:\n") + sql);
+				CANCEL_NO, "Rückgabe:\n" + query.lastError().databaseText()
+				+ "\nSQL-Befehl:\n" + sql);
 			return false;
 		}
 	}

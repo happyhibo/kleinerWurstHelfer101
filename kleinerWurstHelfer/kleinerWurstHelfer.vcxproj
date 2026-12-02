@@ -19,25 +19,29 @@
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
   <Import Project="$(QtMsBuild)\qt_defaults.props" Condition="Exists('$(QtMsBuild)\qt_defaults.props')" />
   <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-    <QtInstall>5.15.2_msvc2019_64</QtInstall>
-    <QtModules>core;sql;gui;svg;widgets;printsupport;webengine;webenginewidgets;webview;webenginecore</QtModules>
+    <QtInstall>6.10.0_msvc2022_64</QtInstall>
+    <QtModules>core;gui;widgets;printsupport;sql;svg;webchannel;webview;positioning;webenginewidgets;pdf</QtModules>
     <QtHeaderSearchPath>
     </QtHeaderSearchPath>
     <QtBuildConfig>debug</QtBuildConfig>
+    <QtDeploy>true</QtDeploy>
+    <QtDeployDebugRelease>debug</QtDeployDebugRelease>
   </PropertyGroup>
   <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-    <QtInstall>5.15.2_msvc2019_64</QtInstall>
-    <QtModules>core;sql;gui;svg;widgets;printsupport;webengine;webenginewidgets;webview;webenginecore</QtModules>
+    <QtInstall>6.10.0_msvc2022_64</QtInstall>
+    <QtModules>core;gui;widgets;printsupport;sql;svg;webchannel;webview;positioning;webenginewidgets;pdf</QtModules>
+    <QtDeployDebugRelease>release</QtDeployDebugRelease>
+    <QtDeploy>true</QtDeploy>
   </PropertyGroup>
   <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') OR !Exists('$(QtMsBuild)\Qt.props')">
     <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />
@@ -150,7 +154,10 @@
   <ItemGroup>
     <QtUic Include="dlgeinstellungen.ui" />
     <QtUic Include="dlgumrechnen.ui" />
-    <QtUic Include="kwh.ui" />
+    <QtUic Include="kwh.ui">
+      <DisplayDependencies Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+      </DisplayDependencies>
+    </QtUic>
     <QtUic Include="mydebugwindow.ui" />
     <QtUic Include="mydialog.ui" />
     <QtUic Include="mynewdialog.ui" />
@@ -165,12 +172,6 @@
     <QtMoc Include="settings.h" />
     <QtMoc Include="dlgeinstellungen.h" />
     <QtMoc Include="dlgumrechnen.h" />
-    <ClInclude Include="GeneratedFiles\ui_dlgeinstellungen.h" />
-    <ClInclude Include="GeneratedFiles\ui_dlgumrechnen.h" />
-    <ClInclude Include="GeneratedFiles\ui_kwh.h" />
-    <ClInclude Include="GeneratedFiles\ui_mydebugwindow.h" />
-    <ClInclude Include="GeneratedFiles\ui_mydialog.h" />
-    <ClInclude Include="GeneratedFiles\ui_mynewdialog.h" />
     <QtMoc Include="myqcombobox.h" />
     <ClInclude Include="resource.h" />
     <QtMoc Include="myqspinbox.h" />
